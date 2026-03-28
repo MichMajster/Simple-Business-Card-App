@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikacja do przechowywania wizytówek</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Przechowywanie wizytówek</h1>
+
+        <!-- Formularz do dodawania wizytówek -->
+        <form id="business-card-form">
+            <label for="firstName">Imię:</label>
+            <input type="text" id="firstName" required>
+
+            <label for="lastName">Nazwisko:</label>
+            <input type="text" id="lastName" required>
+
+            <label for="company">Firma/Instytucja:</label>
+            <input type="text" id="company" required>
+
+            <label for="email">Adres e-mail:</label>
+            <input type="email" id="email" required>
+
+            <label for="address">Adres korespondencyjny:</label>
+            <input type="text" id="address" required>
+
+            <label for="phone">Numer telefonu:</label>
+            <input type="tel" id="phone" required>
+
+            <button type="submit">Dodaj wizytówkę</button>
+        </form>
+
+        
+        <h2>Twoje wizytówki</h2>
+        <div id="business-card-list"></div>
+    </div>
+</body>
+</html>

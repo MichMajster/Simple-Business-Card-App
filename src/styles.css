@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8e3e3;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.business-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-left: 10vw;
+    margin-right: 10vw;
+    border-radius: 5px;
+}
+
+.business-card strong {
+    display: block;
+    font-size: 18px;
+}
+
+.business-card p {
+    margin: 5px 0;
+}
+
+.delete-button {
+    background-color: #c92b3b;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    /* float: right;
+    margin-top: -25px; */
+    /* margin-left: 91%; */
+}
+
+.delete-button:hover {
+    background-color: #c92b3b;
+}
+
+
+.zdje {
+    float: right;
+    height: 140px; 
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    .zdje {
+        height: 15vw; 
+    }
+
+
+    .business-card {
+        margin-left: 5vw;
+        margin-right: 5vw;
+    }
+}
